@@ -1,0 +1,87 @@
+{
+  "theme": "light",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "rationale": "For BioInnovate 2026, an international biotechnology conference, the design must exude academic authority, speed, and modernity. A clean light/paper base (#F9F9FB) with ink-navy (#0A192F) text creates high-contrast readability (Swiss Brutalism). The crimson-magenta (#D81159) accent is used sparingly to drive conversion (Registration) and emotional engagement. This approach feels confident and global.",
+  "colors": {
+    "background": "#F9F9FB",
+    "surface": "#FFFFFF",
+    "primary_accent": "#D81159",
+    "secondary_dark": "#0A192F",
+    "border": "#E2E8F0",
+    "text": {
+      "main": "#0A192F",
+      "muted": "#4A5568",
+      "inverse": "#FFFFFF"
+    }
+  },
+  "typography": {
+    "heading_font": "Cabinet Grotesk, sans-serif",
+    "body_font": "Outfit, sans-serif",
+    "mono_font": "JetBrains Mono, monospace",
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl tracking-tighter font-black text-[#0A192F] leading-tight",
+      "h2": "text-3xl sm:text-4xl tracking-tight font-bold text-[#0A192F] leading-tight",
+      "h3": "text-2xl sm:text-3xl tracking-tight font-semibold text-[#0A192F]",
+      "h4": "text-xl font-medium text-[#0A192F]",
+      "body": "text-base sm:text-lg leading-relaxed text-[#4A5568]",
+      "overline": "text-xs sm:text-sm uppercase tracking-[0.2em] font-semibold text-[#D81159]"
+    }
+  },
+  "layout_and_spacing": {
+    "section_padding": "py-24 sm:py-32 px-6 sm:px-12 lg:px-24",
+    "container": "max-w-7xl mx-auto w-full",
+    "grid_strategy": "Implement the 'Bento' or 'Control Room' grid layout. For 'Thrust Areas', use dense grids (grid-cols-1 md:grid-cols-2 lg:grid-cols-4). Elements should feature sharp edges (rounded-none or max rounded-sm).",
+    "borders": "Utilize 1px borders (border-[#E2E8F0]) extensively for section dividers, cards, and grid items to expose the structural skeleton and reinforce the Swiss style."
+  },
+  "components": {
+    "buttons": "Primary CTA: bg-[#D81159] text-white hover:bg-[#0A192F] hover:text-white transition-all duration-300 rounded-none px-8 py-4 font-bold tracking-wide. Ensure text meets APCA contrast. Include data-testid attribute.",
+    "cards": "Surface white (#FFFFFF), 1px border-[#E2E8F0], no shadows initially. On hover: slight lift (-translate-y-1), subtle shadow-xl, and border darkens to #0A192F. Generous internal padding (p-8).",
+    "navigation": "Sticky/fixed top navigation. Crystal Glassmorphism: backdrop-blur-xl bg-white/80, 1px border-b border-white/40. Must contain mobile hamburger menu (hidden on desktop, desktop links visible).",
+    "icons": "Use lucide-react. Sharp, consistent line weight.",
+    "logos": "Render partner logos (Arizona State University, IAAM, Blude TechX) as clean text-based badges (using JetBrains Mono, uppercase, with a 1px border)."
+  },
+  "motion_and_interactions": {
+    "global": "Smooth scrolling is mandatory. Implement framer-motion for subtle on-scroll reveals (staggered fade-up, 0.4s duration, ease-out).",
+    "hover_states": "Interactive elements must have distinct hover states (e.g., color shift, underline offset for links). Ensure high contrast on focus states."
+  },
+  "sections_instructions": {
+    "hero": "100vh height. Background: autoplay muted looping video (fallback to the provided abstract media URL with a bg-[#0A192F]/60 overlay). The hero must display a countdown timer to July 16, 2026, using the mono font. Prominent CTA.",
+    "about": "Asymmetrical layout. Pair large typography intersecting with an architectural image.",
+    "thrust_areas": "14-item grid. Keep it dense and structured. Minimalist cards.",
+    "ai_builders_workshop": "High-impact section highlighting Blude TechX. Invert the theme here: Background #0A192F, Text #FFFFFF. Use neon/crimson accent. Structure as a 3-step ARC (Research/Build/Career) with a checklist.",
+    "startup_landscape": "Focus on cash prize callout. Use the 'Tracing Beam' border effect (animated glowing border) around the main prize card.",
+    "speakers": "Grid of 15 portraits. Images should be grayscale by default, transitioning to full color on hover.",
+    "important_dates": "Vertical line timeline. Sharp borders, clear hierarchy between dates and event names.",
+    "registration": "Pricing table with clear tiers, followed by a wide container for the Google Form embed.",
+    "footer": "Massive typography for the final Register CTA. Text badges for sponsors.",
+    "mobile": "Floating register button fixed at bottom-right for mobile viewports."
+  },
+  "accessibility": {
+    "contrast": "Verify 4.5:1 ratio for normal text. Overlays must ensure text is legible.",
+    "testing_attributes": "All interactive elements (buttons, links, form inputs) must have data-testid attributes (e.g., data-testid=\"hero-register-btn\")."
+  },
+  "media": {
+    "hero_fallback": "https://images.unsplash.com/photo-1643780668909-580822430155?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGJpb3RlY2hub2xvZ3klMjBETkF8ZW58MHx8fHwxNzgxNTI5NzI4fDA&ixlib=rb-4.1.0&q=85",
+    "about_architecture": [
+      "https://images.unsplash.com/photo-1615406020658-6c4b805f1f30?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBhcmNoaXRlY3R1cmUlMjBidWlsZGluZyUyMGV4dGVyaW9yfGVufDB8fHx8MTc4MTUyOTcyOXww&ixlib=rb-4.1.0&q=85"
+    ],
+    "speakers": [
+      "https://images.unsplash.com/photo-1758613654360-45f1ff78c0cf?crop=entropy&cs=srgb&fm=jpg",
+      "https://images.unsplash.com/photo-1758600587839-56ba05596c69?crop=entropy&cs=srgb&fm=jpg",
+      "https://images.unsplash.com/photo-1767175620484-1ed37931a0d1?crop=entropy&cs=srgb&fm=jpg",
+      "https://images.unsplash.com/photo-1770058443069-e384cd001e9b?crop=entropy&cs=srgb&fm=jpg",
+      "https://images.pexels.com/photos/26728094/pexels-photo-26728094.jpeg",
+      "https://images.pexels.com/photos/7597737/pexels-photo-7597737.jpeg",
+      "https://images.unsplash.com/photo-1767175473698-859bc73e8e64?crop=entropy&cs=srgb&fm=jpg",
+      "https://images.pexels.com/photos/30468636/pexels-photo-30468636.jpeg",
+      "https://images.pexels.com/photos/12311581/pexels-photo-12311581.jpeg",
+      "https://images.unsplash.com/photo-1758613654360-45f1ff78c0cf?crop=entropy&cs=srgb&fm=jpg",
+      "https://images.unsplash.com/photo-1758600587839-56ba05596c69?crop=entropy&cs=srgb&fm=jpg",
+      "https://images.unsplash.com/photo-1767175620484-1ed37931a0d1?crop=entropy&cs=srgb&fm=jpg",
+      "https://images.unsplash.com/photo-1770058443069-e384cd001e9b?crop=entropy&cs=srgb&fm=jpg",
+      "https://images.pexels.com/photos/26728094/pexels-photo-26728094.jpeg",
+      "https://images.pexels.com/photos/7597737/pexels-photo-7597737.jpeg"
+    ]
+  },
+  "instructions_to_main_agent": "Ensure you strictly follow the layout instructions, typography rules, and color contrast. Integrate actual components for sections. Rely exclusively on the provided media URLs. For the hero video, if no external URL is available, implement the provided fallback image. Include data-testid on every interactive element."
+}
