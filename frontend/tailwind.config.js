@@ -13,7 +13,7 @@ module.exports = {
         sm: 'calc(var(--radius) - 4px)'
       },
       fontFamily: {
-        heading: ['Clash Display', 'Cabinet Grotesk', 'sans-serif'],
+        heading: ['Poppins', 'sans-serif'],
         body: ['Outfit', 'sans-serif'],
         mono: ['JetBrains Mono', 'monospace']
       },

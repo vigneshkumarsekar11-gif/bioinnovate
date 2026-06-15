@@ -67,7 +67,7 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 0.3 }}
           className="mt-5 max-w-xl text-white/70 text-base sm:text-lg leading-relaxed"
         >
-          Three days where biotech research becomes discovery, innovation, and enterprise — alongside experts from India and around the world.
+          Three days where biotech research becomes discovery, innovation, and enterprise, alongside experts from India and around the world.
         </motion.p>
 
         <motion.div

@@ -12,7 +12,7 @@ export default function ImportantDates() {
               <h2 className="font-heading text-4xl sm:text-5xl font-bold tracking-tighter leading-[0.95]">
                 Mark your calendar.
               </h2>
-              <p className="mt-5 text-white/60 leading-relaxed">Lock in the deadlines below — early-bird registration saves you the most.</p>
+              <p className="mt-5 text-white/60 leading-relaxed">Lock in the deadlines below. Early-bird registration saves you the most.</p>
             </Reveal>
           </div>
 

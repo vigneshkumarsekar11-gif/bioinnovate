@@ -19,10 +19,10 @@ export default function Speakers() {
               <div className="group relative bg-paper overflow-hidden" data-testid={`speaker-${i}`}>
                 <div className="aspect-[4/5] overflow-hidden bg-ink/5">
                   <img
-                    src={SPEAKER_IMAGES[i]}
+                    src={sp.img || SPEAKER_IMAGES[i]}
                     alt={sp.name}
                     loading="lazy"
-                    className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500"
+                    className="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500"
                   />
                 </div>
                 {sp.online && (
@@ -39,7 +39,7 @@ export default function Speakers() {
           ))}
         </div>
         <Reveal>
-          <p className="mt-8 font-mono text-xs text-ink/40">Speaker list expanding — more global names to be announced.</p>
+          <p className="mt-8 font-mono text-xs text-ink/40">Speaker list expanding. More global names to be announced.</p>
         </Reveal>
       </div>
     </section>

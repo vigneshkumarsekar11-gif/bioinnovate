@@ -23,7 +23,7 @@ export const NAV_LINKS = [
 export const PARTNERS = ["KARE", "Arizona State University", "IAAM", "Blude TechX"];
 
 export const ABOUT = {
-  body: "BioInnovate 2026, organized by Kalasalingam Academy of Research and Education in association with Arizona State University and the Indian Association of Applied Microbiologists (IAAM), is a multidisciplinary platform for emerging innovations in biotechnology. Across three days, it explores advances in genomics, bioengineering, synthetic biology, biopharmaceuticals, and AI-driven life sciences — bringing together leading experts from India and abroad and giving students and young researchers a stage to share work and gain insight into the frontiers of biotechnology and allied fields.",
+  body: "BioInnovate 2026, organized by Kalasalingam Academy of Research and Education in association with Arizona State University and the Indian Association of Applied Microbiologists (IAAM), is a multidisciplinary platform for emerging innovations in biotechnology. Across three days, it explores advances in genomics, bioengineering, synthetic biology, biopharmaceuticals, and AI-driven life sciences, bringing together leading experts from India and abroad and giving students and young researchers a stage to share work and gain insight into the frontiers of biotechnology and allied fields.",
   stats: [
     { value: "3", label: "Days" },
     { value: "15+", label: "Global Speakers" },
@@ -65,7 +65,7 @@ export const AI_WORKSHOP = {
   heading: "The Biological AI Builder's Workshop",
   subhead: "Do research in minutes. Build software with no code. All in one afternoon.",
   pullQuote: "Walk in not knowing how to code. Walk out having built a working tool.",
-  intro: "A 3-hour, fully hands-on workshop that turns researchers, students, and faculty into AI-native builders. No coding experience needed — if you can type a sentence, you can do this. Bring a laptop (fully charged).",
+  intro: "A 3-hour, fully hands-on workshop that turns researchers, students, and faculty into AI-native builders. No coding experience needed. If you can type a sentence, you can do this. Bring a laptop (fully charged).",
   arc: [
     { step: "01", title: "Research", desc: "Find a publishable research gap in minutes." },
     { step: "02", title: "Build", desc: "Ship a working tool, live, with no code." },
@@ -85,8 +85,8 @@ export const AI_WORKSHOP = {
 export const STARTUP_TRACK = {
   eyebrow: "Startup Landscape Track · Curated by Blude TechX",
   heading: "Turn breakthroughs into companies and careers.",
-  subhead: "Sessions that take your biotech or healthcare research from lab bench to funded venture — judged by founders, bankers, and investors.",
-  prizeCallout: "Cash Prize + Mentorship for Winners — the Pitch Competition winner takes home a cash prize and dedicated mentorship to incorporate, navigate regulatory pathways, and build their life-science venture.",
+  subhead: "Sessions that take your biotech or healthcare research from lab bench to funded venture, judged by founders, bankers, and investors.",
+  prizeCallout: "Cash Prize + Mentorship for Winners. The Pitch Competition winner takes home a cash prize and dedicated mentorship to incorporate, navigate regulatory pathways, and build their life-science venture.",
   sessions: [
     {
       num: "01",
@@ -104,15 +104,15 @@ export const STARTUP_TRACK = {
       desc: "Selected teams earn a closed-door session with life-science founders and MedTech/HealthTech mentors: candid guidance on clinical validation, regulatory strategy, IP, and reaching your first pilot or customer.",
     },
   ],
-  whoItsFor: "Open to students and research scholars across biotech, pharma, medical, and allied health fields. Form teams of 2–4 — individuals are welcome too. Want to lead on your campus? Become a Campus Ambassador.",
+  whoItsFor: "Open to students and research scholars across biotech, pharma, medical, and allied health fields. Form teams of 2–4. Individuals are welcome too. Want to lead on your campus? Become a Campus Ambassador.",
 };
 
 export const SPEAKERS = [
-  { name: "Prof. K. Dharmalingam", role: "Director-Research, Aravind Medical Research Foundation, Madurai" },
-  { name: "Prof. A.W. Santhosh Kumar", role: "Vice Chancellor, Amity University, Mumbai" },
-  { name: "Prof. Richard Coico", role: "Director, Clinical & Translational Science Center, SUNY Downstate, New York, USA", online: true },
-  { name: "Dr. Shwetal Mehta", role: "Deputy Director, Ivy Brain Tumor Center, Barrow Neurological Institute, Phoenix, USA" },
-  { name: "Prof. Vel Murugan", role: "Director of Clinical Research, Biodesign Center for Personalized Diagnostics, Arizona State University, USA" },
+  { name: "Prof. K. Dharmalingam", role: "Director-Research, Aravind Medical Research Foundation, Madurai", img: "/speakers/dharmalingam.jpg" },
+  { name: "Prof. A.W. Santhosh Kumar", role: "Vice Chancellor, Amity University, Mumbai", img: "/speakers/santhosh-kumar.jpg" },
+  { name: "Prof. Richard Coico", role: "Director, Clinical & Translational Science Center, SUNY Downstate, New York, USA", online: true, img: "/speakers/richard-coico.jpg" },
+  { name: "Dr. Shwetal Mehta", role: "Deputy Director, Ivy Brain Tumor Center, Barrow Neurological Institute, Phoenix, USA", img: "/speakers/shwetal-mehta.jpg" },
+  { name: "Prof. Vel Murugan", role: "Director of Clinical Research, Biodesign Center for Personalized Diagnostics, Arizona State University, USA", img: "/speakers/vel-murugan.jpg" },
   { name: "Prof. Rajesh Sani", role: "Distinguished Professor, South Dakota Mines, USA" },
   { name: "Prof. S. Mahalingam", role: "IIT Madras, Chennai" },
   { name: "Dr. Devon Taylor", role: "Associate Director, AstraZeneca, Baltimore, USA", online: true },
@@ -172,7 +172,7 @@ export const ORGANIZING_TEAM = [
   { role: "Organizing Secretaries", names: ["Dr. S. Ram Kumar Pandian", "Dr. S. Sheik Asraf"] },
   { role: "Joint Secretaries", names: ["Dr. K. Jyothi", "Dr. P. Priya"] },
   { role: "Treasurer", names: ["Dr. J. Kanimozhi"] },
-  { role: "Industry Partners", names: ["Dr. Vigneshkumar Sekar & Dr. Deepak Venkataraman — Blude Life Science and Tech, Madurai"] },
+  { role: "Industry Partners", names: ["Dr. Vigneshkumar Sekar & Dr. Deepak Venkataraman, Blude Life Science and Tech, Madurai"] },
 ];
 
 export const CONTACTS = [

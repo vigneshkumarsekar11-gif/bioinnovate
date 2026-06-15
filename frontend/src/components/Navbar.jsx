@@ -42,7 +42,7 @@ export default function Navbar() {
           className="flex items-baseline gap-1.5 group"
           data-testid="nav-logo"
         >
-          <span className="font-heading text-xl font-bold tracking-tight text-ink">BioInnovate</span>
+          <span className={`font-heading text-xl font-bold tracking-tight transition-colors ${scrolled ? "text-ink" : "text-white"}`}>BioInnovate</span>
           <span className="font-mono text-xs font-semibold text-crimson">'26</span>
         </a>
 
@@ -53,7 +53,11 @@ export default function Navbar() {
               onClick={() => go(l.href)}
               data-testid={`nav-link-${l.href.slice(1)}`}
               className={`text-sm font-medium tracking-wide transition-colors relative ${
-                active === l.href.slice(1) ? "text-crimson" : "text-ink/70 hover:text-ink"
+                active === l.href.slice(1)
+                  ? "text-crimson"
+                  : scrolled
+                  ? "text-ink/70 hover:text-ink"
+                  : "text-white/80 hover:text-white"
               }`}
             >
               {l.label}
@@ -72,7 +76,7 @@ export default function Navbar() {
         </div>
 
         <button
-          className="lg:hidden text-ink p-2"
+          className={`lg:hidden p-2 transition-colors ${scrolled ? "text-ink" : "text-white"}`}
           onClick={() => setOpen(!open)}
           data-testid="nav-mobile-toggle"
           aria-label="Toggle menu"
