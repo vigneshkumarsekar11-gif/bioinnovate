@@ -16,7 +16,7 @@ export default function FloatingRegister() {
     <button
       onClick={() => document.querySelector("#register")?.scrollIntoView({ behavior: "smooth" })}
       data-testid="floating-register-btn"
-      className="lg:hidden fixed bottom-5 right-5 z-40 bg-crimson text-white font-semibold text-sm px-5 py-3.5 shadow-lg shadow-crimson/30 flex items-center gap-2 active:scale-95 transition-transform"
+      className="lg:hidden fixed bottom-20 right-5 z-[60] bg-crimson text-white font-semibold text-sm px-5 py-3.5 shadow-lg shadow-crimson/30 flex items-center gap-2 active:scale-95 transition-transform"
     >
       Register <ArrowUpRight size={16} />
     </button>
