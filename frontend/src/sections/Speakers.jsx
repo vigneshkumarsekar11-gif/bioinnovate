@@ -19,7 +19,7 @@ export default function Speakers() {
               <div className="group relative bg-paper overflow-hidden" data-testid={`speaker-${i}`}>
                 <div className="aspect-[4/5] overflow-hidden bg-ink/5">
                   <img
-                    src={sp.img || SPEAKER_IMAGES[i]}
+                    src={sp.img ? `${process.env.PUBLIC_URL}${sp.img}` : SPEAKER_IMAGES[i]}
                     alt={sp.name}
                     loading="lazy"
                     className="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500"

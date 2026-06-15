@@ -17,7 +17,7 @@ export default function Hero() {
         poster="https://images.unsplash.com/photo-1643780668909-580822430155?crop=entropy&cs=srgb&fm=jpg&w=1600&q=70"
         data-testid="hero-video"
       >
-        <source src="/hero.mp4" type="video/mp4" />
+        <source src={`${process.env.PUBLIC_URL}/hero.mp4`} type="video/mp4" />
       </video>
       <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/70 to-ink/40" />
       <div className="absolute inset-0 bg-ink/30" />
