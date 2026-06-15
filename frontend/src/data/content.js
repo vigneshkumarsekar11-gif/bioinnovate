@@ -118,11 +118,11 @@ export const SPEAKERS = [
   { name: "Dr. Devon Taylor", role: "Associate Director, AstraZeneca, Baltimore, USA", online: true, img: "/speakers/devon-taylor.jpg" },
   { name: "Shyam S. Biswal, PhD, MPH", role: "Professor, Bloomberg School of Public Health, Johns Hopkins University, USA", online: true, img: "/speakers/shyam-biswal.jpg" },
   { name: "Dr. Kar Muthumani", role: "President, R&D, Bharat Biotech, Hyderabad", img: "/speakers/kar-muthumani.jpg" },
-  { name: "Dr. P. Sundaresan", role: "ICMR Emeritus Scientist, Aravind Medical Research Foundation, Madurai" },
-  { name: "Dr. Somnath Dutta", role: "Associate Professor, Indian Institute of Science, Bangalore" },
-  { name: "Prof. Kulbhushan Tikoo", role: "Dean, NIPER, S.A.S. Nagar, Punjab" },
-  { name: "Dr. Sanjeeva Srivastava", role: "Professor, Biosciences & Bioengineering, IIT Bombay" },
-  { name: "Dr. Utpal Tatu", role: "Professor & Chair, Biochemistry, IISc Bangalore" },
+  { name: "Dr. P. Sundaresan", role: "ICMR Emeritus Scientist, Aravind Medical Research Foundation, Madurai", img: "/speakers/sundaresan.jpg" },
+  { name: "Dr. Somnath Dutta", role: "Associate Professor, Indian Institute of Science, Bangalore", img: "/speakers/somnath-dutta.jpg" },
+  { name: "Prof. Kulbhushan Tikoo", role: "Dean, NIPER, S.A.S. Nagar, Punjab", img: "/speakers/kulbhushan-tikoo.jpg" },
+  { name: "Dr. Sanjeeva Srivastava", role: "Professor, Biosciences & Bioengineering, IIT Bombay", img: "/speakers/sanjeeva-srivastava.png" },
+  { name: "Dr. Utpal Tatu", role: "Professor & Chair, Biochemistry, IISc Bangalore", img: "/speakers/utpal-tatu.gif" },
 ];
 
 export const SPEAKER_IMAGES = [
