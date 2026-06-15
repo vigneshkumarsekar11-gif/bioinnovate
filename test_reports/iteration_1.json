@@ -1,0 +1,42 @@
+{
+  "summary": "Comprehensive frontend testing of BioInnovate 2026 marketing site. All critical flows pass: hero with autoplay video and live countdown (30 days remaining), navbar with 6 smooth-scroll nav links, all section data-testids render, 14 thrust areas, 8 expect cards, 15 speaker cards, 5 important dates, fee table (3 rows + header), Google Form iframe loads, abstract template + email links correct, AI Workshop / Startup Track / Footer CTAs all smooth-scroll to #register, mobile hamburger menu opens/closes correctly and links work. 0 console errors. One minor preview-only UX issue found: the Emergent preview badge overlaps the mobile floating-register-btn at bottom-right.",
+  "backend_issues": {
+    "critical": [],
+    "minor": []
+  },
+  "frontend_issues": {
+    "ui_bugs": [
+      {
+        "component": "FloatingRegister",
+        "issue": "On mobile (390x844) viewport in the preview environment, the 'Made with Emergent' badge (fixed at bottom-right) overlaps the floating-register-btn (also fixed at bottom-5 right-5 z-40) and intercepts pointer events. Playwright real click is blocked by the badge subtree; JS-triggered click works fine, so the handler is correct. In production (no emergent badge) this works as expected, but to be safe for the preview env / future overlays, raise the bottom offset (e.g. bottom-20) or z-index above 1000.",
+        "selector": "[data-testid=\"floating-register-btn\"]",
+        "priority": "LOW"
+      }
+    ],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "test_report_links": [
+    "/app/test_reports/desktop_home.png",
+    "/app/test_reports/mobile_home.png"
+  ],
+  "action_items": [
+    "(Optional, low priority) Adjust FloatingRegister positioning (e.g. bottom-20 right-5) so it doesn't sit under the Emergent preview badge on mobile. Will not affect production deployment but improves preview testability."
+  ],
+  "critical_code_review_comments": [
+    "App.js renders OrganizingTeam section but NAV_LINKS has no link to it; this is intentional per data file but worth noting.",
+    "Hero video falls back to a poster image if /hero.mp4 is missing - good defensive UX.",
+    "All sections use data-testid attributes correctly; speakers are indexed speaker-0..speaker-14 as requested.",
+    "Smooth scroll is implemented via Element.scrollIntoView({behavior:'smooth'}) consistently across Navbar, Hero CTAs, AI Workshop CTA, Startup Track CTA, Footer register, and FloatingRegister - good DRY but could be extracted into a useSmoothScroll hook to reduce duplication."
+  ],
+  "updated_files": [],
+  "success_rate": {
+    "backend": "N/A (frontend-only project, no backend tested per instructions)",
+    "frontend": "100% (all 7 review-request scenarios passed)"
+  },
+  "seed_data_creation": "None - static marketing site with no backend.",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Frontend-only static marketing site. No backend, no auth, no API. Google Form iframe is external (docs.google.com) - verify only that iframe element exists with correct src. All data-testids confirmed present and working. Conference countdown is live and shows ~30 days remaining (target 2026-07-16). Key verified data-testids: navbar, nav-logo, nav-link-{about|ai-workshop|startup-track|speakers|dates|contact}, nav-register-btn, nav-mobile-toggle, nav-mobile-menu, nav-mobile-link-*, nav-mobile-register-btn, hero-video, hero-countdown, hero-register-btn, hero-explore-btn, ai-workshop-cta, startup-track-cta, speaker-0..speaker-14, registration-iframe, open-form-new-tab, download-abstract-template, email-abstract, footer-register-btn, footer-email, contact-{tel}, floating-register-btn. The only quirk: floating-register-btn on mobile is visually overlapped by the Emergent preview badge - this is preview-environment specific.",
+  "rca of the issue": "Floating button overlap RCA: FloatingRegister is positioned `fixed bottom-5 right-5 z-40`. The Emergent preview badge (injected by the preview env, id=emergent-badge) is also positioned at the bottom-right with higher z-stacking, intercepting pointer events. Reproduction: open site on mobile viewport (390x844), scroll past 600px, attempt to click [data-testid='floating-register-btn']. Result: 'Made with Emergent' badge subtree intercepts the click. Mitigation: move floating button up (bottom-20 or bottom-24) so it clears the badge, or use safer positioning."
+}
