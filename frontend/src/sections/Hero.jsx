@@ -17,7 +17,7 @@ export default function Hero() {
         poster="https://images.unsplash.com/photo-1643780668909-580822430155?crop=entropy&cs=srgb&fm=jpg&w=1600&q=70"
         data-testid="hero-video"
       >
-        <source src={`${process.env.PUBLIC_URL}/hero.mp4`} type="video/mp4" />
+        <source src="/hero.mp4" type="video/mp4" />
       </video>
       <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/70 to-ink/40" />
       <div className="absolute inset-0 bg-ink/30" />
@@ -29,7 +29,7 @@ export default function Hero() {
           transition={{ duration: 0.6 }}
           className="font-mono text-[11px] sm:text-sm uppercase tracking-[0.22em] text-crimson font-semibold mb-5 max-w-2xl"
         >
-          International Conference · with Arizona State University (USA) & IAAM
+          An international conference by Department of Biotechnology, Kalasalingam Academy of Research and Education with Arizona State University (USA) & IAAM
         </motion.p>
 
         <motion.h1

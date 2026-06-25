@@ -16,8 +16,8 @@ export default function About() {
             <Reveal delay={0.1}>
               <div className="mt-10 relative overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1615406020658-6c4b805f1f30?crop=entropy&cs=srgb&fm=jpg&w=900&q=70"
-                  alt="Modern research architecture at KARE campus"
+                  src="/about/kalasalingam.avif"
+                  alt="Kalasalingam Academy of Research and Education campus"
                   loading="lazy"
                   className="w-full h-72 object-cover grayscale hover:grayscale-0 transition-all duration-700"
                 />

@@ -73,8 +73,22 @@ export default function Footer() {
         <div className="mt-16 pt-8 border-t border-white/15 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <p className="font-heading text-lg font-bold">BioInnovate <span className="text-crimson font-mono text-sm">'26</span></p>
+            <div className="flex items-center gap-5 mt-4 mb-3">
+              <img
+                src="/brand/blude-lifescience.png"
+                alt="Blude Life Science and Tech"
+                className="h-14 w-auto object-contain"
+                data-testid="footer-blude-lifescience-logo"
+              />
+              <img
+                src="/brand/blude-techx.png"
+                alt="Blude TechX"
+                className="h-9 w-auto object-contain"
+                data-testid="footer-blude-techx-logo"
+              />
+            </div>
             <p className="text-white/40 text-xs mt-1 max-w-xl leading-relaxed">
-              Curated by industry partner Blude Life Science & Tech LLP + Blude TechX, Madurai. Hosted by KARE (School of Bio, Chemical & Process Engineering) + Arizona State University, USA, in association with IAAM.
+              Curated by Blude companies. Blude Life Science & Tech LLP and Blude TechX, Madurai. Hosted by KARE (School of Bio, Chemical & Process Engineering) and Arizona State University, USA, in association with IAAM.
             </p>
           </div>
           <p className="font-mono text-[11px] text-white/40">© 2026 BioInnovate. All rights reserved.</p>
