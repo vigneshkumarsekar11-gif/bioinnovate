@@ -19,16 +19,15 @@ export default function Registration() {
         {/* Fee table */}
         <Reveal delay={0.06}>
           <div className="mt-14 border border-ink/10 overflow-hidden">
-            <div className="grid grid-cols-4 bg-ink text-white font-mono text-[11px] sm:text-xs uppercase tracking-wider">
+            <div className="grid grid-cols-3 bg-ink text-white font-mono text-[11px] sm:text-xs uppercase tracking-wider">
               {FEES.headers.map((h) => (
                 <div key={h} className="p-4 sm:p-5 border-r border-white/10 last:border-r-0">{h}</div>
               ))}
             </div>
             {FEES.rows.map((row, i) => (
-              <div key={row.category} className={`grid grid-cols-4 ${i % 2 ? "bg-white" : "bg-paper"} border-t border-ink/10`}>
+              <div key={row.category} className={`grid grid-cols-3 ${i % 2 ? "bg-white" : "bg-paper"} border-t border-ink/10`}>
                 <div className="p-4 sm:p-5 font-medium text-sm sm:text-base border-r border-ink/10">{row.category}</div>
-                <div className="p-4 sm:p-5 font-mono text-crimson font-semibold border-r border-ink/10">{row.earlyBird}</div>
-                <div className="p-4 sm:p-5 font-mono border-r border-ink/10">{row.late}</div>
+                <div className="p-4 sm:p-5 font-mono text-crimson font-semibold border-r border-ink/10">{row.regular}</div>
                 <div className="p-4 sm:p-5 font-mono">{row.spot}</div>
               </div>
             ))}

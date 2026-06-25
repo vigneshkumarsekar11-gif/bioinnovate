@@ -110,19 +110,13 @@ export const STARTUP_TRACK = {
 export const SPEAKERS = [
   { name: "Prof. K. Dharmalingam", role: "Director-Research, Aravind Medical Research Foundation, Madurai", img: "/speakers/dharmalingam.jpg" },
   { name: "Prof. A.W. Santhosh Kumar", role: "Vice Chancellor, Amity University, Mumbai", img: "/speakers/santhosh-kumar.jpg" },
-  { name: "Prof. Richard Coico", role: "Director, Clinical & Translational Science Center, SUNY Downstate, New York, USA", online: true, img: "/speakers/richard-coico.jpg" },
-  { name: "Dr. Shwetal Mehta", role: "Deputy Director, Ivy Brain Tumor Center, Barrow Neurological Institute, Phoenix, USA", img: "/speakers/shwetal-mehta.jpg" },
-  { name: "Prof. Vel Murugan", role: "Director of Clinical Research, Biodesign Center for Personalized Diagnostics, Arizona State University, USA", img: "/speakers/vel-murugan.jpg" },
-  { name: "Prof. Rajesh Sani", role: "Distinguished Professor, South Dakota Mines, USA", img: "/speakers/rajesh-sani.jpg" },
-  { name: "Prof. S. Mahalingam", role: "IIT Madras, Chennai", img: "/speakers/mahalingam.png" },
-  { name: "Dr. Devon Taylor", role: "Associate Director, AstraZeneca, Baltimore, USA", online: true, img: "/speakers/devon-taylor.jpg" },
-  { name: "Shyam S. Biswal, PhD, MPH", role: "Professor, Bloomberg School of Public Health, Johns Hopkins University, USA", online: true, img: "/speakers/shyam-biswal.jpg" },
-  { name: "Dr. Kar Muthumani", role: "President, R&D, Bharat Biotech, Hyderabad", img: "/speakers/kar-muthumani.jpg" },
   { name: "Dr. P. Sundaresan", role: "ICMR Emeritus Scientist, Aravind Medical Research Foundation, Madurai", img: "/speakers/sundaresan.jpg" },
+  { name: "Dr. Shwetal Mehta", role: "Ina Levine Chair for Brain Tumor Research & Deputy Director, Ivy Brain Tumor Center, Barrow Neurological Institute, Phoenix, AZ, USA", img: "/speakers/shwetal-mehta.jpg" },
+  { name: "Prof. Vel Murugan", role: "Director of Clinical Research, Biodesign Center for Personalized Diagnostics, Arizona State University, Tempe, AZ, USA", img: "/speakers/vel-murugan.jpg" },
+  { name: "Prof. Richard Coico", role: "Director, Clinical & Translational Science Center, SUNY Downstate Health Sciences University, New York, USA", img: "/speakers/richard-coico.jpg" },
   { name: "Dr. Somnath Dutta", role: "Associate Professor, Indian Institute of Science, Bangalore", img: "/speakers/somnath-dutta.jpg" },
-  { name: "Prof. Kulbhushan Tikoo", role: "Dean, NIPER, S.A.S. Nagar, Punjab", img: "/speakers/kulbhushan-tikoo.jpg" },
-  { name: "Dr. Sanjeeva Srivastava", role: "Professor, Biosciences & Bioengineering, IIT Bombay", img: "/speakers/sanjeeva-srivastava.png" },
-  { name: "Dr. Utpal Tatu", role: "Professor & Chair, Biochemistry, IISc Bangalore", img: "/speakers/utpal-tatu.gif" },
+  { name: "Dr. Rameshkumar Marimuthu Ragavan", role: "Assistant Professor, Central University of Rajasthan", img: "/speakers/rameshkumar.jpg" },
+  { name: "Dr. Sankar Natesan", role: "Professor & Chairperson, School of Biotechnology, Madurai Kamaraj University", img: "/speakers/sankar-natesan.jpg" },
 ];
 
 export const SPEAKER_IMAGES = [
@@ -144,19 +138,19 @@ export const SPEAKER_IMAGES = [
 ];
 
 export const DATES = [
-  { event: "Abstract submission deadline", date: "May 20, 2026" },
-  { event: "Notification of acceptance", date: "May 25, 2026" },
-  { event: "Early-bird registration ends", date: "June 30, 2026" },
-  { event: "Spot registration applies after", date: "July 4, 2026" },
+  { event: "Abstract submission deadline", date: "July 10, 2026" },
+  { event: "Notification of acceptance", date: "July 14, 2026" },
+  { event: "Regular registration ends", date: "July 14, 2026" },
+  { event: "Spot registration applies after", date: "July 14, 2026" },
   { event: "Conference", date: "July 16–18, 2026" },
 ];
 
 export const FEES = {
-  headers: ["Category", "Early Bird", "Late", "Spot"],
+  headers: ["Category", "Regular Registration", "Spot"],
   rows: [
-    { category: "UG & PG Students", earlyBird: "₹1,500", late: "₹2,000", spot: "₹2,500" },
-    { category: "Research Fellows & Post-docs", earlyBird: "₹2,500", late: "₹3,000", spot: "₹3,500" },
-    { category: "Faculty / Scientist (Industry)", earlyBird: "₹3,500", late: "₹4,000", spot: "₹4,500" },
+    { category: "UG & PG Students", regular: "₹1,500", spot: "₹2,500" },
+    { category: "Research Fellows & Post-docs", regular: "₹2,500", spot: "₹3,500" },
+    { category: "Faculty / Scientist (Industry)", regular: "₹3,500", spot: "₹4,500" },
   ],
 };
 
